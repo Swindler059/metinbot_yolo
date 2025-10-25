@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['hp_bar', 'metin_stone']
+
+roboflow:
+  workspace: respawnbot
+  project: respawnbot-auouq
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/respawnbot/respawnbot-auouq/dataset/4

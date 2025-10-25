@@ -1,0 +1,18 @@
+{
+    "fps_target": 60,
+    "conf_threshold": 0.6,
+    "mouse_speed": 5,
+    "mouse_smooth_fps": 120,
+    "click_delay": 1.25,
+    "window_title": "Merlis",
+    "skill_key": "1",
+    "auto_keys": [
+        null,
+        null,
+        null
+    ],
+    "wander_e_enabled": true,
+    "wander_e_seconds": 1.0,
+    "wander_w_enabled": true,
+    "wander_w_seconds": 1.0
+}
